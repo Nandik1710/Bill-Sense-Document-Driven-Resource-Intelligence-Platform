@@ -1,0 +1,2 @@
+# Bill-Sense-Document-Driven-Resource-Intelligence-Platform
+BillSense is a document-driven resource intelligence platform that converts unstructured utility bills (images/PDFs) into structured, analyzable data. Using OCR, image preprocessing, and analytics, it extracts usage details, tracks consumption trends, and detects anomalies to enable smarter monitoring and data-driven resource optimization.
